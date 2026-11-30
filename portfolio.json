@@ -120,7 +120,7 @@
    "expectedClose": "2027-06-30",
    "rationale": "Ares Capital (largest US BDC) buying MFIC for $10.88/share ($1.21 cash + $9.67 of ARCC stock, priced at the greater of ARCC NAV or market). Strategic, well-capitalised buyer; both boards unanimous, Apollo affiliates support; no antitrust overlap. The stock leg is a fixed dollar amount converted at closing, so there is no static share hedge.",
    "status": "open",
-   "lastPrice": 10.1,
+   "lastPrice": 10.17,
    "dealValueNow": 10.88,
    "fees": {
     "reversePct": null,
@@ -132,7 +132,7 @@
    "breakPrice": 8.36,
    "downside": 0.186,
    "breakBasis": "undisturbed close 2026-10-26",
-   "breakLoss": 0.01187,
+   "breakLoss": 0.01228,
    "country": "United States",
    "region": "US",
    "sector": "Financials",
@@ -173,8 +173,8 @@
     "geo": "USA"
    },
    "adv20": {
-    "shares": 1028455,
-    "avgClose": 10.179,
+    "shares": 708662,
+    "avgClose": 10.1553,
     "sessions": 20
    },
    "timeline": [
@@ -278,6 +278,14 @@
     [
      "2026-11-25",
      0.07723
+    ],
+    [
+     "2026-11-27",
+     0.06981
+    ],
+    [
+     "2026-11-30",
+     0.07563
     ]
    ]
   },
@@ -305,10 +313,10 @@
     "symbol": "TOWN",
     "shares": 0.14575607827633918,
     "entryPrice": 36.62,
-    "lastPrice": 35.64
+    "lastPrice": 35.94
    },
    "lastPrice": 48.9,
-   "dealValueNow": 50.24317599999999,
+   "dealValueNow": 50.559196,
    "fees": {
     "reversePct": null,
     "targetPct": null,
@@ -319,7 +327,7 @@
    "breakPrice": 39.7,
    "downside": 0.1814,
    "breakBasis": "undisturbed close 2026-10-05",
-   "breakLoss": 0.01274,
+   "breakLoss": 0.01267,
    "country": "United States",
    "region": "US",
    "sector": "Financials",
@@ -519,6 +527,10 @@
     [
      "2026-11-25",
      0.02747
+    ],
+    [
+     "2026-11-27",
+     0.03393
     ]
    ]
   },
@@ -542,7 +554,7 @@
    "expectedClose": "2027-03-31",
    "rationale": "Pontiac Bancorp all-cash $19.78/share for Ottawa Bancorp. Small community-bank deal, routine regulatory approvals, board approved; Q1 2027 close. Thinly traded.",
    "status": "open",
-   "lastPrice": 19.65,
+   "lastPrice": 19.64,
    "dealValueNow": 19.78,
    "fees": {
     "reversePct": null,
@@ -554,7 +566,7 @@
    "breakPrice": 15.9,
    "downside": 0.1783,
    "breakBasis": "undisturbed close 2026-08-19",
-   "breakLoss": 0.01362,
+   "breakLoss": 0.01351,
    "country": "United States",
    "region": "US",
    "sector": "Financials",
@@ -589,8 +601,8 @@
     "geo": "USA"
    },
    "adv20": {
-    "shares": 21315,
-    "avgClose": 19.369,
+    "shares": 21800,
+    "avgClose": 19.392,
     "sessions": 20
    },
    "timeline": [
@@ -763,6 +775,10 @@
     [
      "2026-11-25",
      0.00662
+    ],
+    [
+     "2026-11-27",
+     0.00713
     ]
    ]
   },
@@ -786,7 +802,7 @@
    "expectedClose": "2027-07-31",
    "rationale": "onsemi all-cash $123/share (amended Oct 1). Strategic buyer, cash on hand plus fully committed Morgan Stanley debt. The board reaffirmed onsemi over an unsolicited rival proposal, which also supports the price. Mid-2027 close.",
    "status": "open",
-   "lastPrice": 116.63,
+   "lastPrice": 117.27,
    "dealValueNow": 123,
    "fees": {
     "reversePct": 5.61,
@@ -798,7 +814,7 @@
    "breakPrice": 87.9375,
    "downside": 0.25,
    "breakBasis": "default 25% (undisturbed price unavailable or pre-leaked)",
-   "breakLoss": 0.01728,
+   "breakLoss": 0.01756,
    "country": "United States",
    "region": "US",
    "sector": "Information Technology",
@@ -844,8 +860,8 @@
     "geo": "USA"
    },
    "adv20": {
-    "shares": 1496075,
-    "avgClose": 117.286,
+    "shares": 1462478,
+    "avgClose": 117.2105,
     "sessions": 20
    },
    "timeline": [
@@ -1033,6 +1049,14 @@
     [
      "2026-11-25",
      0.05462
+    ],
+    [
+     "2026-11-27",
+     0.04886
+    ],
+    [
+     "2026-11-30",
+     0.05137
     ]
    ]
   },
@@ -1056,7 +1080,7 @@
    "expectedClose": "2027-06-30",
    "rationale": "Texas Instruments all-cash $231/share. Strategic, investment-grade buyer; shareholders approved and US HSR expired; only remaining foreign approvals. H1 2027 close.",
    "status": "open",
-   "lastPrice": 221.09,
+   "lastPrice": 221.34,
    "dealValueNow": 231,
    "fees": {
     "reversePct": 7.34,
@@ -1068,7 +1092,7 @@
    "breakPrice": 136.62,
    "downside": 0.384,
    "breakBasis": "undisturbed close 2026-02-03",
-   "breakLoss": 0.02674,
+   "breakLoss": 0.02668,
    "country": "United States",
    "region": "US",
    "sector": "Information Technology",
@@ -1113,8 +1137,8 @@
     "geo": "USA"
    },
    "adv20": {
-    "shares": 510515,
-    "avgClose": 221.609,
+    "shares": 488336,
+    "avgClose": 221.5155,
     "sessions": 20
    },
    "timeline": [
@@ -1297,6 +1321,14 @@
     [
      "2026-11-25",
      0.04482
+    ],
+    [
+     "2026-11-27",
+     0.04364
+    ],
+    [
+     "2026-11-30",
+     0.04247
     ]
    ]
   },
@@ -1320,7 +1352,7 @@
    "expectedClose": "2027-09-30",
    "rationale": "Schneider Electric all-cash $205/share. Strategic, investment-grade buyer with limited product overlap; board unanimous. Longer-dated (Q3 2027 assumption).",
    "status": "open",
-   "lastPrice": 196,
+   "lastPrice": 196.85,
    "dealValueNow": 205.0,
    "fees": {
     "reversePct": null,
@@ -1333,7 +1365,7 @@
    "breakPrice": 144.03,
    "downside": 0.2647,
    "breakBasis": "undisturbed close 2026-10-02",
-   "breakLoss": 0.01872,
+   "breakLoss": 0.01892,
    "country": "United States",
    "region": "US",
    "sector": "Information Technology",
@@ -1373,8 +1405,8 @@
     "geo": "USA / France"
    },
    "adv20": {
-    "shares": 1778440,
-    "avgClose": 195.5485,
+    "shares": 1667171,
+    "avgClose": 195.71,
     "sessions": 20
    },
    "timeline": [
@@ -1542,6 +1574,14 @@
     [
      "2026-11-25",
      0.04592
+    ],
+    [
+     "2026-11-27",
+     0.0414
+    ],
+    [
+     "2026-11-30",
+     0.04209
     ]
    ]
   },
@@ -1565,7 +1605,7 @@
    "expectedClose": "2027-03-31",
    "rationale": "EnerSys all-cash $16/share tender offer funded from cash on hand, no financing condition; holders of ~40% have tender support agreements. HSR and UK NSIA clearances; offer expires Dec 3 (extendable).",
    "status": "open",
-   "lastPrice": 15.6,
+   "lastPrice": 15.61,
    "dealValueNow": 16.0,
    "fees": {
     "reversePct": 3.22,
@@ -1577,7 +1617,7 @@
    "breakPrice": 6.01,
    "downside": 0.617,
    "breakBasis": "undisturbed close 2026-10-26",
-   "breakLoss": 0.01834,
+   "breakLoss": 0.01825,
    "realizedPnl": 0.015413,
    "country": "United States",
    "region": "US",
@@ -1625,8 +1665,8 @@
     "geo": "USA"
    },
    "adv20": {
-    "shares": 191855,
-    "avgClose": 15.6595,
+    "shares": 167342,
+    "avgClose": 15.6585,
     "sessions": 20
    },
    "timeline": [
@@ -1735,6 +1775,14 @@
     [
      "2026-11-25",
      0.02564
+    ],
+    [
+     "2026-11-27",
+     0.02498
+    ],
+    [
+     "2026-11-30",
+     0.02498
     ]
    ]
   },
@@ -1758,7 +1806,7 @@
    "expectedClose": "2027-03-31",
    "rationale": "Teledyne all-cash $18.90/share. Strategic serial acquirer, ample liquidity; boards unanimous. HSR and foreign clearances, early 2027 close.",
    "status": "open",
-   "lastPrice": 17.73,
+   "lastPrice": 17.69,
    "dealValueNow": 18.9,
    "fees": {
     "reversePct": null,
@@ -1770,7 +1818,7 @@
    "breakPrice": 12.41,
    "downside": 0.3274,
    "breakBasis": "undisturbed close 2026-08-07",
-   "breakLoss": 0.02022,
+   "breakLoss": 0.01996,
    "country": "United States",
    "region": "US",
    "sector": "Health Care",
@@ -1810,8 +1858,8 @@
     "geo": "USA"
    },
    "adv20": {
-    "shares": 927705,
-    "avgClose": 18.244,
+    "shares": 919495,
+    "avgClose": 18.1708,
     "sessions": 20
    },
    "timeline": [
@@ -1979,6 +2027,14 @@
     [
      "2026-11-25",
      0.06599
+    ],
+    [
+     "2026-11-27",
+     0.0684
+    ],
+    [
+     "2026-11-30",
+     0.06689
     ]
    ]
   },
@@ -2002,7 +2058,7 @@
    "expectedClose": "2027-03-31",
    "rationale": "Epiris-backed Bradbury Bidco recommended cash offer, 1,120p/share by scheme. UK Takeover Code cash confirmation means the funding is committed; board recommends. Q1 2027.",
    "status": "open",
-   "lastPrice": 1105,
+   "lastPrice": 1109,
    "dealValueNow": 1120,
    "fees": {
     "reversePct": null,
@@ -2014,7 +2070,7 @@
    "breakPrice": 726.0,
    "downside": 0.3388,
    "breakBasis": "undisturbed close 2026-04-02",
-   "breakLoss": 0.02421,
+   "breakLoss": 0.02433,
    "country": "United Kingdom",
    "region": "UK",
    "sector": "Communication Services",
@@ -2050,8 +2106,8 @@
     "geo": "UK / USA"
    },
    "adv20": {
-    "shares": 1034775,
-    "avgClose": 1099.55,
+    "shares": 1033244,
+    "avgClose": 1101.0445,
     "sessions": 20
    },
    "timeline": [
@@ -2238,6 +2294,14 @@
     [
      "2026-11-26",
      0.01266
+    ],
+    [
+     "2026-11-27",
+     0.00992
+    ],
+    [
+     "2026-11-30",
+     0.00911
     ]
    ]
   },
@@ -2261,7 +2325,7 @@
    "expectedClose": "2027-03-31",
    "rationale": "Veritas Capital recommended cash offer, 932.8p/share by scheme (the 7.2p interim dividend has been paid). Committed funding under the Code; board recommends; NSIA review expected routine. Q1 2027.",
    "status": "open",
-   "lastPrice": 919.5,
+   "lastPrice": 921,
    "dealValueNow": 932.8,
    "fees": {
     "reversePct": null,
@@ -2273,7 +2337,7 @@
    "breakPrice": 688.125,
    "downside": 0.25,
    "breakBasis": "default 25% (undisturbed price unavailable or pre-leaked)",
-   "breakLoss": 0.01767,
+   "breakLoss": 0.01769,
    "country": "United Kingdom",
    "region": "UK",
    "sector": "Industrials",
@@ -2309,8 +2373,8 @@
     "geo": "UK"
    },
    "adv20": {
-    "shares": 644104,
-    "avgClose": 918.325,
+    "shares": 663133,
+    "avgClose": 918.825,
     "sessions": 20
    },
    "timeline": [
@@ -2491,7 +2555,15 @@
     ],
     [
      "2026-11-26",
-     0.01391
+     0.01336
+    ],
+    [
+     "2026-11-27",
+     0.01281
+    ],
+    [
+     "2026-11-30",
+     0.01336
     ]
    ]
   },
@@ -2515,7 +2587,7 @@
    "expectedClose": "2026-12-31",
    "rationale": "BAWAG all-cash EUR 2.97/share by Irish scheme. Irish State (largest holder) supports; shareholders approved; the High Court sanction hearing began Oct 27, so completion is near (Q4 2026).",
    "status": "open",
-   "lastPrice": 2.97,
+   "lastPrice": 3.14,
    "dealValueNow": 2.97,
    "fees": {
     "reversePct": null,
@@ -2527,7 +2599,7 @@
    "breakPrice": 2.205,
    "downside": 0.25,
    "breakBasis": "default 25% (undisturbed price unavailable or pre-leaked)",
-   "breakLoss": 0.01817,
+   "breakLoss": 0.02209,
    "country": "Ireland",
    "region": "Europe ex-UK",
    "sector": "Financials",
@@ -2568,8 +2640,8 @@
     "geo": "Ireland / Austria"
    },
    "adv20": {
-    "shares": 138570,
-    "avgClose": 2.956,
+    "shares": 247226,
+    "avgClose": 2.9825,
     "sessions": 20
    },
    "timeline": [
@@ -2760,7 +2832,15 @@
     ],
     [
      "2026-11-26",
-     -0.00336
+     -0.04194
+    ],
+    [
+     "2026-11-27",
+     -0.05414
+    ],
+    [
+     "2026-11-30",
+     -0.06309
     ]
    ]
   },
@@ -2784,7 +2864,7 @@
    "expectedClose": "2027-03-31",
    "rationale": "Thrive Holdings all-cash $10/share with debt fully committed by Apollo funds, no financing condition. Board approved; HSR only; the go-shop to Nov 28 is optional upside. Q1 2027.",
    "status": "open",
-   "lastPrice": 9.89,
+   "lastPrice": 9.95,
    "dealValueNow": 10.0,
    "fees": {
     "reversePct": 6.22,
@@ -2796,7 +2876,7 @@
    "breakPrice": 7.41,
    "downside": 0.2538,
    "breakBasis": "undisturbed close 2026-10-28",
-   "breakLoss": 0.01757,
+   "breakLoss": 0.0179,
    "country": "United States",
    "region": "US",
    "sector": "Consumer Discretionary",
@@ -2843,8 +2923,8 @@
     "geo": "USA"
    },
    "adv20": {
-    "shares": 31140355,
-    "avgClose": 9.887,
+    "shares": 20850765,
+    "avgClose": 9.8947,
     "sessions": 20
    },
    "timeline": [
@@ -2945,6 +3025,14 @@
     [
      "2026-11-25",
      0.01112
+    ],
+    [
+     "2026-11-27",
+     0.00503
+    ],
+    [
+     "2026-11-30",
+     0.00654
     ]
    ]
   },
@@ -2968,7 +3056,7 @@
    "expectedClose": "2027-03-31",
    "rationale": "Merck KGaA all-cash $20/ADS by UK scheme. Strategic, investment-grade buyer; board unanimous, ~14% of votes committed. Q1 2027.",
    "status": "open",
-   "lastPrice": 20,
+   "lastPrice": 20.02,
    "dealValueNow": 20.0,
    "fees": {
     "reversePct": null,
@@ -2981,7 +3069,7 @@
    "breakPrice": 8.68,
    "downside": 0.5605,
    "breakBasis": "undisturbed close 2026-10-16",
-   "breakLoss": 0.01788,
+   "breakLoss": 0.01782,
    "realizedPnl": 0.005915,
    "country": "United Kingdom",
    "region": "UK",
@@ -3023,8 +3111,8 @@
     "geo": "UK / Germany"
    },
    "adv20": {
-    "shares": 1279780,
-    "avgClose": 19.8065,
+    "shares": 1177907,
+    "avgClose": 19.8302,
     "sessions": 20
    },
    "timeline": [
@@ -3152,6 +3240,14 @@
     [
      "2026-11-25",
      0.0
+    ],
+    [
+     "2026-11-27",
+     -0.001
+    ],
+    [
+     "2026-11-30",
+     -0.00025
     ]
    ]
   },
@@ -3494,11 +3590,19 @@
    "long": 82.8161,
    "short": 5.1947,
    "open": 13
+  },
+  {
+   "date": "2026-11-27",
+   "nav": 100.4338,
+   "cash": 22.2624,
+   "long": 83.4099,
+   "short": 5.2385,
+   "open": 13
   }
  ],
- "asOf": "2026-11-26 13:06 UTC",
+ "asOf": "2026-11-30 15:29 UTC",
  "analytics": {
-  "updated": "2026-11-26 13:06 UTC",
+  "updated": "2026-11-30 15:30 UTC",
   "benchmarks": {
    "^GSPC": {
     "name": "S&P 500",
@@ -3562,6 +3666,14 @@
      [
       "2026-11-25",
       7182.7798
+     ],
+     [
+      "2026-11-27",
+      7297.4902
+     ],
+     [
+      "2026-11-30",
+      7321.3501
      ]
     ]
    },
@@ -3627,6 +3739,14 @@
      [
       "2026-11-25",
       36.91
+     ],
+     [
+      "2026-11-27",
+      36.87
+     ],
+     [
+      "2026-11-30",
+      36.83
      ]
     ]
    },
@@ -3691,7 +3811,11 @@
      ],
      [
       "2026-11-25",
-      17.68
+      17.67
+     ],
+     [
+      "2026-11-27",
+      17.67
      ]
     ]
    },
@@ -3757,21 +3881,29 @@
      [
       "2026-11-25",
       91.64
+     ],
+     [
+      "2026-11-27",
+      91.67
+     ],
+     [
+      "2026-11-30",
+      91.6709
      ]
     ]
    }
   },
   "fxUsd": {
-   "GBP": 1.3102,
-   "EUR": 1.0976,
-   "CAD": 0.7029
+   "GBP": 1.3031,
+   "EUR": 1.0893,
+   "CAD": 0.7007
   },
   "notionalAum": 100000000,
   "riskFree": {
    "symbol": "^IRX",
    "name": "13-week T-bill yield",
-   "annualPct": 4.155,
-   "date": "2026-11-25"
+   "annualPct": 4.162,
+   "date": "2026-11-30"
   },
   "universe": {
    "definition": "Equal-weight benchmark: every active (pending, signed) deal on the site with a US, UK or European target",
@@ -3937,11 +4069,6 @@
      "sector": "Financials"
     },
     {
-     "ticker": "DV",
-     "region": "US",
-     "sector": "Information Technology"
-    },
-    {
      "ticker": "LXFR",
      "region": "UK",
      "sector": "Materials"
@@ -4085,6 +4212,11 @@
      "ticker": "EQH",
      "region": "US",
      "sector": "Financials"
+    },
+    {
+     "ticker": "KNTK",
+     "region": "US",
+     "sector": "Energy"
     },
     {
      "ticker": "BILL",
@@ -4482,6 +4614,11 @@
      "sector": "Health Care"
     },
     {
+     "ticker": "ASH",
+     "region": "US",
+     "sector": "Materials"
+    },
+    {
      "ticker": "AYTU",
      "region": "US",
      "sector": "Health Care"
@@ -4500,6 +4637,11 @@
      "ticker": "private",
      "region": "Europe ex-UK",
      "sector": "Energy"
+    },
+    {
+     "ticker": "LIND",
+     "region": "US",
+     "sector": "Consumer Discretionary"
     }
    ]
   }
