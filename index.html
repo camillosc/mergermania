@@ -17176,9 +17176,9 @@ function naReason(d) {
   const n = d.spreadNote || "", t = String(d.targetTicker || "").trim();
   if (!t || /^(private|n\/a|none|-)$/i.test(t)) return "n/a – private";
   if (isNotCalc(d)) {
+    if (/morris trust/i.test(n)) return "n/a – RMT";
     if (/reverse merger|reverse-merger|survives|surviving/i.test(n)) return "n/a – reverse merger";
     if (/spin-?off/i.test(n)) return "n/a – spin-off";
-    if (/morris trust/i.test(n)) return "n/a – RMT";
     if (/carve-?out|asset sale|asset or carve|divestiture|division/i.test(n)) return "n/a – carve-out";
     if (/chapter 11|restructuring|bankrupt/i.test(n)) return "n/a – restructuring";
     if (/special (dividend|distribution)/i.test(n)) return "n/a – special div. not fixed";
