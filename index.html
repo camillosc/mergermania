@@ -17163,9 +17163,16 @@ function quoteSym(t) {
   if (!t) return null;
   t = String(t).trim();
   if (/^(private|n\/a|-|none|tbd)$/i.test(t)) return null;
-  const sfx = {ASX:".AX", TSXV:".V", TSX:".TO", LSE:".L", AIM:".L"};
-  const m = t.match(/^([A-Z0-9.\-]+)\s*\((ASX|TSXV|TSX|LSE|AIM)\)/i);
+  const sfx = {ASX:".AX", TSXV:".V", TSX:".TO", LSE:".L", AIM:".L", AMS:".AS", EPA:".PA", ETR:".DE", BME:".MC", BIT:".MI", TYO:".T"};
+  const m = t.match(/^([A-Z0-9.\-]+)\s*\((ASX|TSXV|TSX|LSE|AIM|AMS|EPA|ETR|BME|BIT|TYO)\)/i);
   if (m) return m[1].toUpperCase() + sfx[m[2].toUpperCase()];
+  // Bloomberg-style "TICKER XX" (optionally "... Equity") -> Yahoo suffix
+  const bbg = {SM:".MC", NA:".AS", FP:".PA", LN:".L", GY:".DE", GR:".DE", IM:".MI", JP:".T", JT:".T", SS:".ST", DC:".CO", ID:".IR", AU:".AX", CN:".TO", HK:".HK", SW:".SW", NO:".OL", BB:".BR"};
+  const b = t.match(/^([A-Z0-9.\-\/]+)\s+(SM|NA|FP|LN|GY|GR|IM|JP|JT|SS|DC|ID|AU|CN|HK|SW|NO|BB)(\s+EQUITY)?$/i);
+  if (b) { let k = b[1].toUpperCase().replace("/", "-"); const c = b[2].toUpperCase(); if (c === "HK" && /^\d+$/.test(k)) k = k.padStart(4, "0"); return k + bbg[c]; }
+  // US share classes: "BF/B" -> "BF-B" (Yahoo format)
+  const sc = t.match(/^(?:[A-Z]+:\s*)?([A-Z]{1,5})\/([A-Z])$/i);
+  if (sc) return (sc[1] + "-" + sc[2]).toUpperCase();
   if (t.includes(":")) t = t.split(":").pop().trim();
   t = t.split(/[\s\/,(]/)[0].toUpperCase();
   return /^[A-Z0-9][A-Z0-9.\-]{0,11}$/.test(t) ? t : null;
@@ -17228,6 +17235,16 @@ async function fetchLivePrices() {
     }
   }
   await Promise.all([worker(), worker(), worker(), worker()]);
+  // Up to two retry passes for symbols still missing (rate limits / transient errors): back off, smaller batches, two workers.
+  for (let pass = 1; pass <= 2; pass++) {
+    const missing = list.concat(fx).filter(s => !quotes[s]);
+    if (!missing.length) break;
+    await new Promise(r => setTimeout(r, 1200 * pass));
+    chunks.length = 0;
+    for (let i = 0; i < missing.length; i += 6) chunks.push(missing.slice(i, i + 6));
+    next = 0;
+    await Promise.all([worker(), worker()]);
+  }
   const fresh = q => q && typeof q.price === "number" && q.price > 0 && (!q.ts || Date.now() - q.ts * 1000 < 10 * 86400000);
   // Pence vs pounds (and cents vs rand): convert the feed's unit to the row's listing unit.
   const unitPx = (d, q) => { const want = priceCur(d), have = q.currency;
