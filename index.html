@@ -17255,6 +17255,7 @@ async function fetchLivePrices() {
         calc = " = " + (lt.cash || 0) + " + " + (lt.collar ? "collar" : lt.ratio) + " x " + lt.acq + " " + +ap.toFixed(4);
       }
       let cash = lt.cash || 0, ok = true;
+      if (!calc && (lt.fxCash || []).length) calc = " = " + (lt.cash || 0);
       for (const f of (lt.fxCash || [])) { const r = quotes[f.fx]; if (!fresh(r)) { ok = false; break; } cash += f.amt * r.price; calc += " + " + f.amt + " " + (f.cur || "") + " x " + f.fx + " " + +r.price.toFixed(4); }
       if (!ok) continue;
       value = cash + stockLeg;
