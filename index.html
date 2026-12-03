@@ -4596,23 +4596,23 @@ const DEALS = [
     "geo": "USA",
     "industry": "Healthcare / Precision Oncology Diagnostics",
     "announced": "2026-07-20",
-    "expectedClose": "2026-12-31",
-    "status": "pending",
+    "expectedClose": "2026-12-01",
+    "status": "approved",
     "category": "active_deal",
-    "closingProbability": 80,
+    "closingProbability": 100,
     "dealPrice": 16.25,
-    "dealTerms": "Definitive merger agreement announced July 20, 2026 under which Tempus AI acquires Personalis in a transaction valued at approximately $1.5 billion. Personalis shareholders receive consideration of $16.25 per share, a 6% premium to the prior close and a 28% premium to the unaffected 30-day volume-weighted average price. The consideration is primarily stock, with Tempus retaining the option to pay up to 50% in cash and a maximum exchange ratio of 0.3356 Tempus shares per Personalis share. Closing is expected in late 2026 or early 2027 subject to Personalis shareholder approval and customary regulatory conditions.",
+    "dealTerms": "Completed December 1, 2026. Tempus AI closed its acquisition of Personalis for a total enterprise value of approximately $1.5 billion, net of its existing ownership interest. At closing Tempus paid Personalis shareholders approximately $600 million in cash and issued approximately $900 million of Tempus Class A common stock; the agreed consideration was $16.25 per share. Tempus entered into a new credit agreement with funds managed by Ares to fund part of the cash portion.",
     "dealSize": 1500,
     "dealCurrency": "USD",
-    "dealRisk": "medium",
-    "description": "Tempus AI is acquiring Personalis for about $1.5 billion, roughly $16.25 per share, primarily in stock with an option for up to half in cash. The rationale centers on Personalis' NeXT Personal minimal-residual-disease test for detecting circulating tumor DNA in blood. Because much of the consideration is stock, arbitrage value moves with the Tempus share price.",
-    "comment": "[2026-11-02 spread review] Review: No source URL in the input. The 0.3356 ratio is the fixed ratio that applies below the $48.42 collar floor, not a 'maximum'. The HSR waiting period has expired.\n(2026-07-28) New addition (missed in prior run). Tempus AI to acquire Personalis at $16.25/share, ~$1.5B, primarily stock with up to 50% cash option; announced July 20, 2026 per SEC 8-K/Form 425, Bloomberg, and aggregators. Triple-source verified.",
-    "currentPrice": 15.76,
-    "spread": 3.11,
-    "annualizedReturn": 19.2,
-    "daysToClose": 59,
-    "spreadCalc": "As of 2026-11-02 21:00 UTC. Deal value 16.25 USD = 0 cash + 0.3356 x TEM 78.48, capped at 16.25. Target price 15.76 USD (PSNL). Gross spread = (value - price)/price = 3.11%. Annualized = spread x 365 / 59 days to 2026-12-31 = 19.2%. $16.25 per share, paid in TEM Class A stock under a collar. If TEM's 15-day VWAP before closing is above $48.42, the exchange ratio floats ($16.25 / VWAP), so the value is fixed at $16.25. At or below $48.42 the ratio is fixed at 0.3356 TEM shares, so the value is 0.3356 x TEM. Formula: min(16.25, 0.3356 x TEM) is roughly max-equivalent, i.e. value = 16.25 when TEM > 48.42, otherwise 0.3356 x TEM. Tempus may pay up to 50% of the consideration in cash ($16.25 per share). This is a Tempus election, not a holder election, and it does not change the value. Price source: Yahoo Finance via mergeranalyst-quote.",
-    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1527753/000119312526427872/d141436ddefm14a.htm",
+    "dealRisk": "low",
+    "description": "Tempus AI completed its acquisition of Personalis, a provider of tumor-informed minimal residual disease testing, on December 1, 2026 for a total enterprise value of about $1.5 billion, paid roughly 40% in cash and 60% in Tempus Class A stock. Personalis shares have ceased trading on Nasdaq.",
+    "comment": "(2026-12-03) Completed. Tempus announced on December 1, 2026 that the acquisition has closed, one day after the Personalis special meeting scheduled for November 30. Consideration at closing was approximately $600 million in cash and approximately $900 million in Tempus Class A stock, so Tempus used part of its cash election; Personalis is now referred to as formerly Nasdaq: PSNL. Status moved from pending to approved in the 8am scan; the closing predates this run by two days. Sources: Tempus press release furnished on Form 8-K, December 1 (primary); Investing.com; Seeking Alpha.\n[2026-11-02 spread review] Review: No source URL in the input. The 0.3356 ratio is the fixed ratio that applies below the $48.42 collar floor, not a 'maximum'. The HSR waiting period has expired.\n(2026-07-28) New addition (missed in prior run). Tempus AI to acquire Personalis at $16.25/share, ~$1.5B, primarily stock with up to 50% cash option; announced July 20, 2026 per SEC 8-K/Form 425, Bloomberg, and aggregators. Triple-source verified.",
+    "currentPrice": 16.25,
+    "spread": 0.0,
+    "annualizedReturn": null,
+    "daysToClose": 0,
+    "spreadCalc": "Completed 2026-12-01. No spread remains.",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526483808/d165481dex991.htm",
     "quoteSymbol": "PSNL",
     "priceCurrency": "USD",
     "liveTerms": {
@@ -4621,7 +4621,7 @@ const DEALS = [
       "acq": "TEM",
       "cap": 16.25
     },
-    "spreadNote": "DEFM14A (21 Oct 2026): the parties expect to complete the mergers as soon as practicable after the special meeting, scheduled for 30 Nov 2026. The original guidance was late 2026 or early 2027.",
+    "spreadNote": "Completed December 1, 2026; Personalis shares no longer trade.",
     "fees": {
       "regime": "standard",
       "target": {
@@ -4646,7 +4646,8 @@ const DEALS = [
       "confidence": "high",
       "verified": "2026-11-05"
     },
-    "breakupFee": "Target $76.8m (5.1%) / Reverse $76.8m (5.1%) regulatory"
+    "breakupFee": "Target $76.8m (5.1%) / Reverse $76.8m (5.1%) regulatory",
+    "noAnnualize": true
   },
   {
     "target": "Mitie Group plc",
@@ -7723,9 +7724,9 @@ const DEALS = [
     "announced": "2026-03-11",
     "expectedClose": "2026-12-31",
     "status": "pending",
-    "closingProbability": 88,
+    "closingProbability": 35,
     "description": "Cintas to acquire UniFirst for $310/share in cash and stock. Croatti family (2/3 voting power) signed support agreement. Regulatory review ahead. | Breakup: $166M (target). Combined: ~45-50% North American uniform rental  -  significant antitrust risk.",
-    "comment": "[2026-11-02 spread review] Review: The row is stale on regulatory status. Shareholders approved the deal on June 11, 2026. The FTC issued a Second Request on June 11, 2026, and the parties certified substantial compliance on Oct 2, 2026. Under an FTC timing agreement they will not close before Dec 11, 2026 unless the FTC closes its review earlier. The Canadian Competition Bureau issued a Supplementary Information Request (SIR) on J\n[2026-11-02 spread review] Review: Duplicate of id 123. Regulatory status is stale: there was an FTC Second Request on June 11, 2026, compliance was certified Oct 2, and a timing agreement bars closing before Dec 11, 2026. The Canadian Competition Bureau's SIR response was completed Sept 29. Shareholders approved the deal on June 11, 2026. Outside date is Jan 10, 2027.",
+    "comment": "(2026-12-03) Antitrust challenge. Per press reports of December 2, 2026, the Federal Trade Commission and a group of states (New York and Texas among them, plus the District of Columbia) sued in federal court in Boston to block the merger, alleging it would reduce competition in uniform rental and laundry services by combining two of the three providers able to serve large national customers. Reports add that the companies agreed to a temporary restraining order holding the businesses separate until the court rules, and that the Canadian Competition Bureau has also moved against the deal. The suit followed reports earlier in the week of a final meeting between company executives and the commissioners. UniFirst shares fell roughly 5% in regular trading and a further 4% after hours. The January 10, 2027 outside date now sits well inside any realistic litigation calendar, and Cintas owes a $350 million reverse termination fee if the deal is blocked. Closing probability cut from 88% to 35% and risk raised to high. Status is left at pending in this run only because no company filing or agency release could be retrieved to serve as the primary source; the move to at-risk is queued for the next scan. Sources: Reuters, Bloomberg News, MLex, Seeking Alpha.\n[2026-11-02 spread review] Review: The row is stale on regulatory status. Shareholders approved the deal on June 11, 2026. The FTC issued a Second Request on June 11, 2026, and the parties certified substantial compliance on Oct 2, 2026. Under an FTC timing agreement they will not close before Dec 11, 2026 unless the FTC closes its review earlier. The Canadian Competition Bureau issued a Supplementary Information Request (SIR) on J\n[2026-11-02 spread review] Review: Duplicate of id 123. Regulatory status is stale: there was an FTC Second Request on June 11, 2026, compliance was certified Oct 2, and a timing agreement bars closing before Dec 11, 2026. The Canadian Competition Bureau's SIR response was completed Sept 29. Shareholders approved the deal on June 11, 2026. Outside date is Jan 10, 2027.",
     "dealSize": 5500,
     "evEbitda": null,
     "dealCurrency": "USD",
@@ -7750,7 +7751,7 @@ const DEALS = [
         "detail": "With Croatti family support, shareholder approval highly likely."
       }
     ],
-    "dealRisk": "medium",
+    "dealRisk": "high",
     "breakupFee": "Target $213.3m (3.9%) / Reverse $350m (6.4%) regulatory",
     "marketShare": "~45% uniform rental",
     "spreadCalc": "As of 2026-11-02 21:00 UTC. Deal value 328.522 USD = 155 cash + 0.772 x CTAS 224.77. Target price 258.51 USD (UNF). Gross spread = (value - price)/price = 27.08%. Annualized = spread x 365 / 59 days to 2026-12-31 = 167.5%. $155.00 cash plus 0.7720 CTAS shares per UNF share (common and Class B). Fixed ratio, no collar. Cash is paid for fractional shares. Price source: Yahoo Finance via mergeranalyst-quote.",
@@ -7764,7 +7765,7 @@ const DEALS = [
       "ratio": 0.772,
       "acq": "CTAS"
     },
-    "spreadNote": "Cintas 8-K, Oct 6, 2026: 'continues to expect that the Mergers will close prior to the end of calendar year 2026'. Under the FTC timing agreement there is no close before Dec 11, 2026. Outside date is Jan 10, 2027.",
+    "spreadNote": "FTC and a group of states sued on Dec 2, 2026 in Boston federal court to block the deal, per press reports; the parties reportedly agreed to a temporary restraining order pending a ruling. Outside date is Jan 10, 2027, so closing by then now depends on an extension and a litigation win or settlement. Reverse termination fee $350m.",
     "fees": {
       "regime": "standard",
       "target": {
@@ -9835,19 +9836,19 @@ const DEALS = [
     "geo": "USA",
     "industry": "Energy / Offshore Drilling",
     "announced": "2026-02-09",
-    "expectedClose": "2026-12-31",
-    "status": "pending",
-    "closingProbability": 80,
-    "dealTerms": "15.2350 RIG per VAL share. HSR expires April 9, 2026.",
+    "expectedClose": "2026-12-01",
+    "status": "approved",
+    "closingProbability": 100,
+    "dealTerms": "Completed December 1, 2026. All-stock combination by Bermuda court-sanctioned scheme of arrangement: each Valaris share was exchanged for 15.235 Transocean (NYSE: RIG) shares, with approximately 1.058 billion Transocean shares issued. Former Transocean holders own about 53% and former Valaris holders about 47% of the combined company on a fully diluted basis.",
     "dealSize": 7100,
     "dealCurrency": "USD",
-    "dealRisk": "medium",
+    "dealRisk": "low",
     "category": "active_deal",
     "dealPrice": 94.9141,
     "currentPrice": 94.69,
-    "spread": 0.24,
-    "annualizedReturn": 1.5,
-    "daysToClose": 59,
+    "spread": 0.0,
+    "annualizedReturn": null,
+    "daysToClose": 0,
     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/314808/000114036126040674/ef20084275_8k.htm",
     "quoteSymbol": "VAL",
     "priceCurrency": "USD",
@@ -9856,9 +9857,9 @@ const DEALS = [
       "ratio": 15.235,
       "acq": "RIG"
     },
-    "spreadCalc": "As of 2026-11-02 21:00 UTC. Deal value 94.9141 USD = 0 cash + 15.235 x RIG 6.23. Target price 94.69 USD (VAL). Gross spread = (value - price)/price = 0.24%. Annualized = spread x 365 / 59 days to 2026-12-31 = 1.5%. All-stock: fixed 15.235 Transocean (RIG) shares per Valaris share, via a Bermuda court-sanctioned scheme of arrangement. No cash and no collar. Price source: Yahoo Finance via mergeranalyst-quote.",
-    "spreadNote": "Oct 14, 2026 8-K: closing anticipated in Q4 2026. HSR investigation closed Sep 30, 2026; CADE (Brazil) cleared it Oct 13, 2026, with a 15-day finality period, after which all regulatory conditions are met. Valaris court meeting and Transocean EGM are on Nov 24, 2026; the Bermuda sanction hearing is ",
-    "comment": "[2026-11-02 spread review] Review: The exchange ratio is 15.235, the same as the input's 15.2350. HSR did not simply expire April 9: Transocean withdrew and refiled, and the DOJ closed its investigation Sep 30, 2026. The input's dealPrice of 82.12 is a stale implied value; compute it live from RIG. Added the source.",
+    "spreadCalc": "Completed 2026-12-01. Each Valaris share was exchanged for 15.235 Transocean shares. No spread remains.",
+    "spreadNote": "Completed December 1, 2026; Valaris shares and warrants no longer trade on the NYSE.",
+    "comment": "(2026-12-03) Completed. Transocean closed the acquisition on December 1, 2026, following approval by both sets of shareholders on November 24 and the Supreme Court of Bermuda sanction on November 26. Valaris holders received 15.235 Transocean shares per share; Valaris shares and warrants stopped trading on the NYSE the same day. The combined fleet is 68 units, five fewer than the 73 projected at signing in February, and the company targets more than $200 million of annual cost savings by end-2028 and leverage of about 1.5x within 24 months. Status moved from pending to approved in the 8am scan; the closing predates this run by two days. Sources: Transocean closing announcement and Form 8-K of December 1 (as relayed by TipRanks company-announcements); The Royal Gazette; Baird Maritime.\n[2026-11-02 spread review] Review: The exchange ratio is 15.235, the same as the input's 15.2350. HSR did not simply expire April 9: Transocean withdrew and refiled, and the DOJ closed its investigation Sep 30, 2026. The input's dealPrice of 82.12 is a stale implied value; compute it live from RIG. Added the source.",
     "fees": {
       "regime": "standard",
       "target": {
@@ -9883,7 +9884,9 @@ const DEALS = [
       "confidence": "high",
       "verified": "2026-11-05"
     },
-    "breakupFee": "Target $173m (2.4%) / Reverse $195m (2.8%)"
+    "breakupFee": "Target $173m (2.4%) / Reverse $195m (2.8%)",
+    "noAnnualize": true,
+    "description": "Transocean completed its all-stock acquisition of Valaris on December 1, 2026, creating an offshore driller with 68 units (33 ultra-deepwater drillships, seven harsh-environment semisubmersibles and 28 jackups), about $12.7 billion of backlog and an enterprise value of roughly $16.5 billion. Valaris shares have ceased trading on the NYSE."
   },
   {
     "target": "Veeco Instruments Inc",
@@ -16525,6 +16528,46 @@ const DEALS = [
       "confidence": "high",
       "verified": "2026-12-03"
     }
+  },
+  {
+    "target": "BUILT Brands (protein bars and puffs)",
+    "targetTicker": "private",
+    "acquirer": "The Hershey Company (NYSE: HSY)",
+    "geo": "USA",
+    "industry": "Consumer / Packaged food - functional snacking (protein bars)",
+    "dealPrice": null,
+    "priceCurrency": "USD",
+    "dealValue": "$2.8bn cash plus contingent consideration of up to $400m; about $2.3bn net of roughly $500m of anticipated tax benefits",
+    "dealTerms": "Definitive agreement announced December 3, 2026 for Hershey to acquire BUILT Brands for $2.8 billion in cash, plus contingent consideration of up to $400 million. Hershey values the anticipated tax benefits at approximately $500 million, for a net price of about $2.3 billion. Funding is from cash on hand and short-term borrowings, with longer-term financing to be determined; Hershey expects no change to its credit rating and a return to target leverage within 24 months of closing. Closing is expected in the first quarter of 2027, subject to customary regulatory approvals and other closing conditions. BUILT is expected to operate independently at first under its existing management.",
+    "announced": "2026-12-03",
+    "expectedClose": "2027-Q1",
+    "status": "pending",
+    "category": "active_deal",
+    "closingProbability": 90,
+    "dealSize": 2800,
+    "dealCurrency": "USD",
+    "dealRisk": "low",
+    "spread": null,
+    "annualizedReturn": null,
+    "noAnnualize": true,
+    "otherBidders": "",
+    "breakupFee": "Not disclosed",
+    "fees": {
+      "regime": "not-disclosed",
+      "target": null,
+      "reverse": null,
+      "equityValue": {
+        "amt": 2800,
+        "cur": "USD",
+        "basis": "headline cash purchase price (private target; excludes up to $400m contingent consideration)"
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/exhibit991-wonkapressrelea.htm",
+      "confidence": "low",
+      "verified": "2026-12-03"
+    },
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/exhibit991-wonkapressrelea.htm",
+    "description": "Hershey has agreed to buy BUILT Brands, a Utah-based maker of protein bars and puffs founded in 2018, for $2.8 billion in cash plus up to $400 million of contingent consideration. BUILT expects about $500 million of net sales in 2026, up roughly 17%, and is the No. 2 U.S. protein bar brand in measured channels; it joins Hershey's ONE and FULFIL brands. Closing is expected in the first quarter of 2027.",
+    "comment": "(2026-12-03) New row, 8am scan. Private target, so there is no arbitrage spread; tracked as a sizeable strategic consumer deal announced before the open. The price is roughly 5.6x expected 2026 net sales on the headline figure, or about 4.6x net of the tax benefits Hershey cites. Regulatory risk looks limited: Hershey's existing protein brands are small relative to the category, although the company's own framing that the combined portfolio makes it a U.S. protein-bar leader means the antitrust filing will get a real look. No financing condition is described and Hershey expects to keep its rating. Termination fees are not disclosed in the announcement. Probability set at 90%. Triple-source verified: Hershey press release furnished on Form 8-K, December 3 (primary); Bloomberg and Reuters (secondary); Investing.com (tertiary), agreeing on the parties, the $2.8 billion cash price, the contingent consideration and first-quarter 2027 timing."
   }
 ];
 
