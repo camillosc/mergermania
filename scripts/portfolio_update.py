@@ -49,11 +49,30 @@ def load_deals():
     i = html.index('const DEALS = [') + len('const DEALS = ')
     return json.loads(html[i:html.index('\n];', i) + 2])
 
+def _yahoo_direct(sym):
+    """Fallback when the worker has no price: Yahoo chart API directly (query1, then query2)."""
+    for host in ('query1', 'query2'):
+        try:
+            r = subprocess.run(['curl', '-s', '--max-time', '20', '-A', 'Mozilla/5.0', f'https://{host}.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?interval=1d&range=1d'],
+                               capture_output=True, text=True).stdout
+            m = json.loads(r)['chart']['result'][0]['meta']
+            if m.get('regularMarketPrice'):
+                return {'price': m['regularMarketPrice'], 'prev': m.get('previousClose') or m.get('chartPreviousClose'), 'ts': m.get('regularMarketTime'),
+                        'currency': m.get('currency'), 'source': f'yahoo-{host}-direct'}
+        except Exception:
+            continue
+    return None
+
 def quotes(symbols):
     out, syms = {}, sorted({s for s in symbols if s})
     for k in range(0, len(syms), 12):              # worker: max 12 symbols/request; urllib gets 403, so use curl
         r = subprocess.run(['curl', '-s', '--max-time', '30', QUOTE + ','.join(syms[k:k + 12])], capture_output=True, text=True)
-        out.update(json.loads(r.stdout or '{}').get('quotes', {}))
+        try: out.update(json.loads(r.stdout or '{}').get('quotes', {}))
+        except ValueError: pass
+    for s in syms:                                  # fallback chain: worker -> Yahoo direct
+        if not (out.get(s) or {}).get('price'):
+            q = _yahoo_direct(s)
+            if q: out[s] = q
     return out
 
 def is_eu(sym):
