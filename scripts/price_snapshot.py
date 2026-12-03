@@ -163,6 +163,7 @@ def snapshot(D):
                 stock = max(c['lo'] * ap, min(c['hi'] * ap, c['value'])) if c else lt['ratio'] * ap
                 calc = f" = {lt.get('cash') or 0} + {lt.get('ratio', 'collar')} x {lt['acq']} {round(ap, 4)}"
             cash = lt.get('cash') or 0
+            if not calc and lt.get('fxCash'): calc = f' = {cash}'
             for f in lt.get('fxCash') or []:
                 fx = Q.get(f.get('fx'))
                 if not fresh(fx): cash = None; break
