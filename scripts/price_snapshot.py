@@ -142,11 +142,6 @@ def snapshot(D):
         s = sym_of(d); q = Q.get(s)
         if not fresh(q): res['noQuote'].append(s); continue
         px = unit_adj(d, q)
-        if (d.get('currentPrice') or 0) > 0 and not (0.67 < px / d['currentPrice'] < 1.5):
-            # big move vs the stored price: accept only if a second, independent source agrees within 3% (guards unit/symbol errors)
-            alt = from_nasdaq(s) if q.get('source') != 'nasdaq' else from_yahoo(s)
-            if not (alt and abs(unit_adj(d, alt) / px - 1) < 0.03):
-                res['guard'].append(f"{s} {d['currentPrice']}->{px}"); continue
         lt = d.get('liveTerms') if isinstance(d.get('liveTerms'), dict) else None
         value = d.get('dealPrice'); calc = ''
         if lt:
@@ -174,6 +169,12 @@ def snapshot(D):
             if lt.get('floor') is not None: value = max(value, lt['floor'])
             value = round(value, 4)
         if not isinstance(value, (int, float)) or value <= 0: res['noTerms'].append(s); continue
+        if (d.get('currentPrice') or 0) > 0 and not (0.67 < px / d['currentPrice'] < 1.5) and not (0.6 < px / value < 1.25):
+            # Big move vs the stored price AND far from the deal value: likely a unit/symbol error, unless a second source agrees
+            # within 3%. Checking against the deal value lets newly signed deals (target re-rates toward the offer) through.
+            alt = from_nasdaq(s) if q.get('source') != 'nasdaq' else from_yahoo(s)
+            if not (alt and abs(unit_adj(d, alt) / px - 1) < 0.03):
+                res['guard'].append(f"{s} {d['currentPrice']}->{px} (deal {value})"); continue
         d['currentPrice'] = round(px, 4)
         d['dealPrice'] = value
         d['spread'] = round((value - px) / px * 100, 2)

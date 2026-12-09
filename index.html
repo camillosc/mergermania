@@ -15784,9 +15784,9 @@ const DEALS = [
     "dealRisk": "medium",
     "otherBidders": "None disclosed.",
     "breakupFee": "Not yet disclosed (merger agreement 8-K pending)",
-    "currentPrice": 106.1,
-    "spread": null,
-    "annualizedReturn": null,
+    "currentPrice": 204.57,
+    "spread": 30.69,
+    "annualizedReturn": 47.9,
     "description": "Samsung Electronics has signed a definitive agreement to buy Modexus Solutions (formerly Modine Manufacturing), a Racine, Wisconsin maker of data center cooling and commercial HVAC systems, for $267.35 per share in cash, about $14.5 billion. The deal needs a two-thirds shareholder vote, HSR clearance and CFIUS clearance, has no financing condition, and is expected to close in mid-2027.",
     "comment": "(2026-12-09) Status moved from rumored to pending, 7am scan. Modexus and Samsung announced a definitive agreement after the close on December 8, 2026 at $267.35 per share in cash (~$14.5bn equity value), in line with the roughly $15bn figure in earlier press reports and about 31% above the December 8 close of $204.57. No financing condition; cash on hand. The gating items are the two-thirds shareholder vote (a higher bar than a simple majority) and CFIUS review of a Korean strategic buyer acquiring a U.S. data center cooling supplier; HSR overlap looks modest given Samsung's small U.S. commercial HVAC presence. Probability set at 85% pending the merger agreement terms (fees, outside date, regulatory efforts covenant). Triple-source verified: company press release via PR Newswire, December 8 (primary); Reuters and CNBC reports of December 8-9 (secondary); TipRanks and StockTitan (tertiary), agreeing on price, equity value, conditions and mid-2027 timing.\n(2026-12-05, 8am) Updated on a second press report. Bloomberg reported on December 4, 2026 that the talks are advanced, at about $15bn in cash, with an announcement possible in the week of December 7; that is roughly double the December 4 closing market value of ~$7.6bn and far above the $7.5-8bn range that circulated in November. Still press-report only (no price per share, no agreement, no company statement), so status stays rumored; probability raised to 55. The company changed its name from Modine Manufacturing to Modexus Solutions in November 2026 (ticker MOD unchanged per the quote feeds). Watch for a signed agreement and Form 8-K; a cash deal would need a shareholder vote, HSR and Korean clearances. Verification: Bloomberg (December 4, 2026); Investing.com via Yahoo Finance; Dealroom News.\n(2026-11-13) New row, 7am scan. Press-report target only: no proposal price, no board statement and no filing, so status rumored. The reported timeline (weeks, not months) and Samsung's stated appetite for data center infrastructure make a firm offer plausible, and a $7.5-8bn figure circulating in Korean press would imply a meaningful premium even to the post-report price; CFIUS exposure should be limited for a cooling-equipment maker, but any deal would still need a Modine shareholder vote and HSR/Korean clearances. Verification: Bloomberg report of November 12, 2026 (via Digitimes and The Next Web summaries); Seoul Economic Daily (November 13, 2026); SamMobile and Analytics Insight coverage.",
     "sourceUrl": "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html",
@@ -15811,7 +15811,10 @@ const DEALS = [
       "acq": null,
       "note": "$267.35 cash per share"
     },
-    "spreadNote": "All-cash $267.35 per share. Company guides to closing in mid-calendar year 2027 (2027-07-31 used as a conservative date). Requires two-thirds shareholder vote, HSR and CFIUS clearance."
+    "spreadNote": "All-cash $267.35 per share. Company guides to closing in mid-calendar year 2027 (2027-07-31 used as a conservative date). Requires two-thirds shareholder vote, HSR and CFIUS clearance.",
+    "priceAsOf": "2026-12-08 close",
+    "priceSource": "yahoo-query1",
+    "spreadCalc": "Close Dec 8, 2026 (yahoo-query1, pre-announcement). Deal value 267.35 cash. Price 204.57. Spread = (value - price)/price = 30.69%; annualized = spread x 365 / 234 days to expected close 2027-07-31 (mid-2027) = 47.9%."
   },
   {
     "target": "Metro Bank Holdings plc",
@@ -17587,8 +17590,6 @@ async function fetchLivePrices() {
     const q = quotes[symOf(d)];
     if (!fresh(q)) continue;
     const price = unitPx(d, q);
-    // Guard against a wrong symbol or unit mismatch: skip moves of more than 50% vs the stored (daily snapshot) price.
-    if (d.currentPrice > 0 && (price / d.currentPrice > 1.5 || price / d.currentPrice < 0.67)) continue;
     let value = d.dealPrice, calc = "";
     const lt = ltOf(d);
     if (lt) {
@@ -17610,6 +17611,10 @@ async function fetchLivePrices() {
       if (lt.floor != null) value = Math.max(value, lt.floor);
       value = +value.toFixed(4);
     }
+    // Guard against a wrong symbol or unit mismatch: skip a move of more than 50% vs the stored (daily snapshot) price
+    // unless the new price sits near the deal value (a newly signed deal re-rating toward the offer is expected).
+    const rel = d.currentPrice > 0 ? price / d.currentPrice : 1;
+    if ((rel > 1.5 || rel < 0.67) && !(value > 0 && price / value > 0.6 && price / value < 1.25)) continue;
     d.currentPrice = +price.toFixed(4);
     const asOf = q.ts ? new Date(q.ts * 1000).toLocaleString("en-US", {month:"short", day:"numeric", hour:"2-digit", minute:"2-digit"}) : "now";
     if (value > 0) {
